@@ -1,0 +1,6 @@
+{
+  "appId": "com.freddybear.fnaf",
+  "appName": "Five Nights at Freddybear",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
